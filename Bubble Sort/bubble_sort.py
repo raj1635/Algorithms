@@ -10,7 +10,6 @@ def bubble_sort(numbers):
         if not swapped:
             break
 if __name__== "__main__":
-    nums = [1,2,3,4,5]
+    nums = [1,2,5,77,99,60,36,3,5,222]
     bubble_sort(nums)
     print(nums)
-    
