@@ -39,7 +39,7 @@ def bubble_sort(elements,keys):
         if not swapped:
             break
 if __name__ == "__main__":
-    # bubble_sort(elements,keys="transaction_amount")
+    bubble_sort(elements,keys="transaction_amount")
     bubble_sort(elements,keys='name')
     for element in elements:
         print(element)
